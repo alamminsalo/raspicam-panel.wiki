@@ -32,4 +32,7 @@
   * Log Info
    * View the device log on browser
 
+  *Live view
+   * User can view live image (still images on a timer of 1-5 sec) to test device camera
+
   * Logout
