@@ -1,4 +1,4 @@
-###Requirements specification
+###User stories
 
 ##Features
 
@@ -36,3 +36,4 @@
  * User can view live image (still images on a timer of 1-5 sec) to test device camera
 
 * Logout
+  * User can logout
