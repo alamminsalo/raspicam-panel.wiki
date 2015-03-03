@@ -18,22 +18,18 @@
 ##Management page
 
 ###Tabbed interface for different sections
-  * General settings
+  * Account settings
     * Change admin password
-    * Enable ssh
-      * Set ssh user and password??
-    * Reboot device
+    * Change associated email
 
-  * Camera settings
-    * Toggle video/image mode
+  * System settings
+    * Toggle video/image cameramode
     * Set video mode capture length in seconds
     * Set device sleep time after activating
-  
-  * Email settings
-    * Change the associated email account for this device
+    * Enable/disable SSH
+    * Reboot device
 
   * Log Info
    * View the device log on browser
 
-  * Log out
-    * Logs the user out
+  * Logout
