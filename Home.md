@@ -8,3 +8,4 @@ Welcome to the raspicam-panel wiki!
 * [UI-Mockup](mockup)
 * [Use Cases Diagram](cases)
 * [Sequence Diagram](sequence)
+* [Gantt Chart](gantt)
