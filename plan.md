@@ -31,4 +31,4 @@ The panel will be written with PHP. Some file operations might be made using she
 
 This is a one-man-project, so workload balancing is going to be solid 1:1 for the whole project. However, if you're not happy with that information, here's a gantt-chart for those who want to know more.
 
-![](gantt)
+[Gantt Chart](gantt)
