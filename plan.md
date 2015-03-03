@@ -17,6 +17,14 @@ Theoretically speaking you could make certain site "activity" tracking, then com
 
 ##RaspiCam-panel
 
+Features
+
+* HTTP Basic-authentication
+* Apache server
+* Implementation using PHP
+* Login page
+* Management page
+
 The panel's bread job is to take user interaction and transform them to configuration files for the raspicam-server to use. Upon applying changes, the configuration files will be written and the raspicam server restarted, setting the changes online.
 
 My goal is to also create general usability tools for the panel, which include
@@ -25,13 +33,6 @@ My goal is to also create general usability tools for the panel, which include
 * Device reboot
 * Log viewer 
 
-Features
-
-* HTTP Basic-authentication
-* Apache server
-* Implementation using PHP
-* Login page
-* Management page
 
 The panel will be written with PHP. Some file operations might be made using shell scripting or even C, depending on convenience factor, and implemented using simple system calls from the php-side.
 
