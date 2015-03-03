@@ -4,7 +4,7 @@ Welcome to the raspicam-panel wiki!
 
 * [About](about)
 * [Project Plan](plan)
-* [Requirements specification](requirements)
+* [User Stories](userstories)
 * [UI-Mockup](mockup)
 * [Use Cases Diagram](cases)
 * [Sequence Diagram](sequence)
