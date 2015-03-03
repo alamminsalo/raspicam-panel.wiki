@@ -36,3 +36,4 @@
    * View the device log on browser
 
   * Log out
+    * Logs the user out
