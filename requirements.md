@@ -20,9 +20,17 @@
 ###Tabbed interface for different sections
   * General settings
     * Change admin password
-    * Reboot device)
+    * Reboot device
+
   * Camera settings
     * Toggle video/image mode
     * Set video mode capture length in seconds
     * Set device sleep time after activating
-  * 
+  
+  * Email settings
+    * Change the associated email account for this device
+
+  * Logging
+   * View the device log on browser
+
+  * Log out
