@@ -4,3 +4,4 @@ Welcome to the raspicam-panel wiki!
 
 * [About](about)
 
+* [Project prequisites](project)
