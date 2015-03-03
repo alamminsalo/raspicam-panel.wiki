@@ -1,13 +1,5 @@
 #User stories
 
-##Features
-
-* HTTP Basic-authentication
-* Apache server
-* Implementation using PHP
-* Login page
-* Management page
-
 ##Login page
 
 * Upon arrival, a user lands on login page.
