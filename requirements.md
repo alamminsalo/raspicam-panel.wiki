@@ -20,6 +20,8 @@
 ###Tabbed interface for different sections
   * General settings
     * Change admin password
+    * Enable ssh
+      * Set ssh user and password??
     * Reboot device
 
   * Camera settings
@@ -30,7 +32,7 @@
   * Email settings
     * Change the associated email account for this device
 
-  * Logging
+  * Log Info
    * View the device log on browser
 
   * Log out
