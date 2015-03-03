@@ -25,6 +25,14 @@ My goal is to also create general usability tools for the panel, which include
 * Device reboot
 * Log viewer 
 
+Features
+
+* HTTP Basic-authentication
+* Apache server
+* Implementation using PHP
+* Login page
+* Management page
+
 The panel will be written with PHP. Some file operations might be made using shell scripting or even C, depending on convenience factor, and implemented using simple system calls from the php-side.
 
 ##Workload Balancing
