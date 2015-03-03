@@ -8,8 +8,8 @@ User should be able to setup and manage his/her hunting camera application/serve
 ##RaspiCam-server
 
 The raspicam-server takes care of using hardware. It will be implemented using C, C++ and a couple of unix shell scripts. It needs to have mail server installed for sending images to user. Doesn't need a  database, instead it uses local configuration files (text-files) and parses them accordingly.
-be
-Basically it runs a background daemon, which checks for PIR-sensor status and takes a picture with the camera if movement is detected. Then the picture is sent to users email using a mailserver.
+
+Basically it runs a background daemon, which checks for PIR-sensor status and takes a picture with the camera if movement is detected. Then the picture is sent to user's email using a mailserver.
 
 The server logs events to a .log file, which can be used for debugging purposes. 
 
