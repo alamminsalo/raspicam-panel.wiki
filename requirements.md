@@ -18,21 +18,21 @@
 ##Management page
 
 ###Tabbed interface for different sections
-  * Account settings
-    * Change admin password
-    * Change associated email
+* Account settings
+  * Change admin password
+  * Change associated email
 
-  * System settings
-    * Toggle video/image cameramode
-    * Set video mode capture length in seconds
-    * Set device sleep time after activating
-    * Enable/disable SSH
-    * Reboot device
+* System settings
+  * Toggle video/image cameramode
+  * Set video mode capture length in seconds
+  * Set device sleep time after activating
+  * Enable/disable SSH
+  * Reboot device
 
-  * Log Info
-   * View the device log on browser
+* Log Info
+ * View the device log on browser
 
-  *Live view
-   * User can view live image (still images on a timer of 1-5 sec) to test device camera
+* Live view
+ * User can view live image (still images on a timer of 1-5 sec) to test device camera
 
-  * Logout
+* Logout
