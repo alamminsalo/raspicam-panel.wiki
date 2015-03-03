@@ -3,5 +3,6 @@ Welcome to the raspicam-panel wiki!
 ###Table of Contents
 
 * [About](about)
-
-* [Project prequisites](project)
+* [The panel](panel)
+* [Requirements specification](requirements)
+* [UI-Mockup](mockup)
