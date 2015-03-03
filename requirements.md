@@ -1,4 +1,4 @@
-###User stories
+#User stories
 
 ##Features
 
@@ -16,8 +16,6 @@
 * When given the correct password, the server logs the user in and the user can manage the device
 
 ##Management page
-
-###Tabbed interface for different sections
 * Account settings
   * Change admin password
   * Change associated email
