@@ -8,4 +8,6 @@ Upon sensor detecting movement (thermal difference threshold in delta-time) the 
 and the image is removed from the storage (could be due to change).
 
 However the hunting cam poses a problem and it's the configuration aspect of the device. 
-Here comes to the picture a management panel implementation.
+It need a management/configuration panel so it can be accessed and modified from outside (external network).
+
+
