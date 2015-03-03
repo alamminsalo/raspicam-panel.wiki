@@ -17,4 +17,12 @@
 
 ##Management page
 
-*
+###Tabbed interface for different sections
+  * General settings
+    * Change admin password
+    * Reboot device)
+  * Camera settings
+    * Toggle video/image mode
+    * Set video mode capture length in seconds
+    * Set device sleep time after activating
+  * 
