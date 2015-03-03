@@ -27,5 +27,8 @@ My goal is to also create general usability tools for the panel, which include
 
 The panel will be written with PHP. Some file operations might be made using shell scripting or even C, depending on convenience factor, and implemented using simple system calls from the php-side.
 
-##Project timeline
+##Workload Balancing
+
+This is a one-man-project, so workload balancing is going to be solid 1:1 for the whole project. However, if you're not happy with that information, here's a gantt-chart for those who want to know more.
+
 ![](http://student.labranet.jamk.fi/~G7719/raspicam/gantt.png)
