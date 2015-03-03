@@ -1,3 +1,29 @@
 #Project Plan
 
-[!](http://student.labranet.jamk.fi/~G7719/raspicam/gantt.png)
+##Goal
+
+My goal is to implement a functioning admin panel made with PHP.
+User should be able to setup and manage his/her hunting camera application/server, which will be running in raspberry pi. Both systems (Apache Server/PHP, raspicam-server) run on same local machine.
+
+##RaspiCam-server
+
+The raspicam-server takes care of using hardware. It will be implemented using C, C++ and a couple of unix shell scripts. It needs to have mail server installed for sending images to user. Doesn't need a  database, instead it uses local configuration files (text-files) and parses them accordingly.
+
+Basically it runs a background daemon, which checks for PIR-sensor status and takes a picture with the camera if movement is detected. Then the picture is sent to users email using a mailserver.
+
+The server logs events to a .log file, which can be used for debugging purposes. 
+
+Theoretically speaking you could make certain site "activity" tracking, then comparing data from multiple spots to see which give the most optimal results (most animal movement etc). Might get implemented, but as the project stands it will not be implemented on this iteration.
+
+##RaspiCam-panel
+
+The panel's bread job is to take user interaction and transform them to configuration files for the raspicam-server to use. Upon applying changes, the configuration files will be written and the raspicam server restarted, bringing the new settings online.
+
+My goal is to also create general usability tools for the panel, which include
+* SSH enabling/disabling
+* SSH username and password management
+* Device reboot
+* Log viewer
+
+##Project timeline
+![](http://student.labranet.jamk.fi/~G7719/raspicam/gantt.png)
