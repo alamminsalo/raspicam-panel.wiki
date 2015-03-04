@@ -15,6 +15,9 @@ The RaspiCam is a daemon process written in C/C++ and some shell scripting. Its 
 ###Hardware
 Raspberry Pi is a small ARM-based device developed for mostly educational and diy-purposes. It has fairly good amount of processing power compared to its size and basically acts as a miniature PC. It should be noted that in this project it won't be using an external battery, so performance and power-usage requirements can be relaxed.
 
+###Operating system
+The operating system to be installed on the device is Minibian, which essentially is a netinst image for Raspbian OS. Raspbian is an ARM-compliant, Debian based Linux-distribution. 
+
 All of this project's software is meant to run locally on the same device.
 
 ##Features
