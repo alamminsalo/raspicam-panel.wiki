@@ -1,15 +1,19 @@
 #Requirements Specification
 
 ##Description
+RaspiCam-panel is a php-written web management panel for RaspiCam. 
+The features include account management, onboard system configuration management and
+a landing page for logging in.
 
-##Login page
+##Features
+###Login page
 
 * Upon arrival, a user lands on login page.
 * The page uses a local file (not relational database) to update and read the admin password.
 * Only one user because of the nature of the product (a personal hunting device).
 * When given the correct password, the server logs the user in and the user can manage the device
 
-##Management page
+###Management page
 * Account settings
   * Change admin password
   * Change associated email
