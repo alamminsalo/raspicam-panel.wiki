@@ -52,6 +52,9 @@ All of this project's software is meant to run locally on the same device.
 ##Architecture description
 The architecture will be implemented using shared resources on the system, such as shared configuration files. These include definitions of camera operations upon activation, sleep timers and user's email address as well as template email file. The front-end (webpanel) can read and write these files and back-end is meant to only read these files on start. The back-end program will be made with minimal approach; only required components are implemented, with minimal amount of allocation of heap variables, and minimal amount of coding overall. The reason for this approach is to take advantage of the various well-tested gnu-tools using system calls from the service, rather than implementing them to the service itself, which would only lengthen the testing and implementation process without much gains.
 
+Below is crude model of the overall structure of the system.
+![](http://student.labranet.jamk.fi/~G7719/raspicam/architecture.png)
+
 ##Quality requirements
 Quality requirements are set so that they meet the requirements set by the delivering party.
 These include
