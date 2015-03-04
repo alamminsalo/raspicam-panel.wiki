@@ -2,6 +2,8 @@
 
 ##Description
 
+The software is made as a personal assignment for a couple of courses at Jyväskylä University of Applied Sciences. These courses are embedded systems development, web-server technologies and software designing, respectively. 
+
 ###Panel
 RaspiCam-panel is a php-written web management panel for RaspiCam. 
 The features include account management, onboard system configuration management and
@@ -46,6 +48,18 @@ All of this project's software is meant to run locally on the same device.
 
 ##Quality requirements
 
-* The device should work
+Quality requirements are set so that they meet the requirements set by the delivering party.
+These include
+
+* Implementing raspicam-server to the device successfully, with minimal amount of out-of-box binaries used
+* Implementing the admin panel php-page successfully
+* Integrating both systems successfully
+* Deployment package creation
+* Throughout documentation
+* Throughout testing for critical components
 
 ##Performance requirements
+
+* The operating system should have minimal packages installed to have a working system, to shorten boot-up time
+* Minimal operations when "idling", with a long enough sleep time after activating to reduce power-consumption
+* Minimal amount of running background services
