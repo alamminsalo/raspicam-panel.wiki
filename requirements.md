@@ -73,4 +73,4 @@ These include
 * Minimal amount of running background services
 
 ##Delivery
-Once finished and accepted by the developing party, the software source is packed and delivered the authoring teacher holding the courses.
+Once finished and accepted by the developing party, the software source is packed and delivered to the authoring teacher holding the courses.
