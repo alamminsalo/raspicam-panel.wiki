@@ -71,3 +71,6 @@ These include
 * The operating system should have minimal packages installed to have a working system, to shorten boot-up time
 * Minimal operations when "idling", with a long enough sleep time after activating to reduce power-consumption
 * Minimal amount of running background services
+
+##Delivery
+Once finished and accepted by the developing party, the software source is packed and delivered the authoring teacher holding the courses.
