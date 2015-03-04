@@ -1,12 +1,16 @@
 #Requirements Specification
 
 ##Description
+
+###Panel
 RaspiCam-panel is a php-written web management panel for RaspiCam. 
 The features include account management, onboard system configuration management and
 a landing page for logging in. It runs over apache server with PHP service enabled.
 
+###System service
 The RaspiCam is a daemon process written in C/C++ and some shell scripting. Its purpose is to act as a hunting camera background software. Once deployed and running, the software checks  Raspberry Pi's GPIO pin status for PIR-sensor activation, which measures thermal activity in front of the sensor. Once activated, the software takes an image with the camera device plugged onto the board and saves it to the local directory. Then it sends aforementioned image to a recipients email, alerting the user of activity near the device.
 
+###Hardware
 Raspberry Pi is a small ARM-based device developed for mostly educational and diy-purposes. It has fairly good amount of processing power compared to its size and basically acts as a miniature PC. It should be noted that in this project it won't be using an external battery, so performance and power-usage requirements can be relaxed.
 
 All of this project's software is meant to run locally on the same device.
