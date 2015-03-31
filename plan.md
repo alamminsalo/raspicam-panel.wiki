@@ -20,7 +20,7 @@ Theoretically speaking you could make certain site "activity" tracking, then com
 Features
 
 * HTTP Basic-authentication
-* Apache server
+* Nginx server
 * Implementation using PHP
 * Login page
 * Management page
