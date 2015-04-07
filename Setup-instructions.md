@@ -1,7 +1,7 @@
 ##Needed software
 
 ####ffmpeg (with flv, h264, webm support)
-- preferably built from source (beware, takes 6-9 hours on raspberry pi)
+- needs built from source (beware, takes 6-9 hours on raspberry pi)
 
 - test with
 
