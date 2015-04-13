@@ -16,4 +16,8 @@
 
 ####[To setup nginx rtmp-streaming module](http://ftp.tuebingen.mpg.de/pub/kyb/towolf/raspberry-camera-streaming/)
 
+To add nginx and php server user (with me was 'www-data') to video group (to use the camera):
+
+`sudo chmod -a -G video www-data`
+
 Sadly can't remember all the dependencies but they were easy to google!
