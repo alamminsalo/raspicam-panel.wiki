@@ -6,7 +6,14 @@
 
 Nginxille täytyy asettaa konfiguraatiotiedostossa oikea polku sijaintiin, jossa php-sivut ovat.
 
-Asennusskripti asettaa tämän defaulttina /var/www/php-polkuun, sekä myös siirtää php-tiedostot sinne
+(Asennusskripti asettaa tämän defaulttina /var/www/php-polkuun, sekä myös siirtää php-tiedostot sinne)
+
+
+## Paneelin käyttöohje
+
+Etusivulle saavuttaessa näkyy yhteenveto laitteen tilasta (kaikki ominaisuudet eivät ole vielä implementattuja)
+
+Jos olet unohtanut salasanan, login-sivulla on linkki salasanan resettaukseen (tämä vaatii, että olet asettanut emailin config-tiedostoon, install.sh kysyy tämän sinulta suoritettaessa)
 
 
  
