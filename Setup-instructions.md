@@ -25,6 +25,8 @@ To add nginx and php server user (with me was 'www-data') to video group (to use
 
 ###Raspicam
 
+Before running install.sh, check that correct user (the user with the mutt email configured) is used on the email send line
+
 `git clone https://github.com/alamminsalo/raspicam-panel`
 
 `cd raspicam-panel`
