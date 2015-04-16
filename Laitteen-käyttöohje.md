@@ -15,6 +15,5 @@ Etusivulle saavuttaessa näkyy yhteenveto laitteen tilasta (kaikki ominaisuudet 
 
 Jos olet unohtanut salasanan, login-sivulla on linkki salasanan resettaukseen (tämä vaatii, että olet asettanut emailin config-tiedostoon, install.sh kysyy tämän sinulta suoritettaessa)
 
-
- 
+Livekuvan katselu tapahtuu watch-sivulta. Sivulla on yksinkertainen kytkin streamauksen aloittamiseen ja lopettamiseen. Muista kytkeä stream pois päältä (joko päivittämällä sivu tai painamalla Offline-nappia) lopettaessasi katselun, sillä muutoin se jää päälle.
 
