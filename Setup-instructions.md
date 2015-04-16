@@ -30,4 +30,9 @@ cd raspicam-panel
 ./install.sh`
 
 It will ask for sudo rights, so make sure you do this on administration account
+
+Needed deps include: php5-fpm mutt raspivid raspistill
+
+Be sure to configure mutt for the user
+
 Sadly can't remember all the dependencies but they were easy to google!
