@@ -34,3 +34,7 @@ Kirjautuminen laitteesta ulos tapahtuu logout-linkillä paneelissa.
 `sudo service raspicam start`
 
 `sudo service raspicam stop`
+
+##Järjestelmän päivitys
+
+Järjestelmän voi päivittää ajamalla git-kansiossa yksinkertaisesti git pull, joka hakee muutokset projektin git-reposta. Tämän jälkeen asennus uudelleen install.sh-skriptillä.
