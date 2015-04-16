@@ -23,4 +23,11 @@ To add nginx and php server user (with me was 'www-data') to video group (to use
 
 `sudo chmod -a -G video www-data`
 
+###Raspicam
+
+`git clone https://github.com/alamminsalo/raspicam-panel
+cd raspicam-panel
+./install.sh`
+
+It will ask for sudo rights, so make sure you do this on administration account
 Sadly can't remember all the dependencies but they were easy to google!
