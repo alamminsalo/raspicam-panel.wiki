@@ -22,3 +22,10 @@ Livekuvan katselu tapahtuu watch-sivulta. Sivulla on yksinkertainen kytkin strea
 Asetustenvaihtosivulla voit vaihtaa laitteen asetuksia. Sivu lataa arvot suoraan config.txt-tiedostosta, joten voit samalta sivulta myös käydä katsomassa arvot oikeiksi. Salasanan vaihto edellyttää vähintään kuusimerkkistä jonoa password-kentissä.
 
 Kirjautuminen laitteesta ulos tapahtuu logout-linkillä paneelissa.
+
+
+##Raspicam-palvelun käynnistys ja pysäytys
+
+`sudo service raspicam start`
+
+`sudo service raspicam stop`
