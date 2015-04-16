@@ -10,4 +10,4 @@ Welcome to the raspicam-panel wiki!
 * [Sequence Diagram](sequence)
 * [Gantt Chart](gantt)
 * [Setup Instructions](Setup-instructions)
-* [Käyttöohje](kayttoohje)
+* [Käyttöohje](Laitteen-käyttöohje)
