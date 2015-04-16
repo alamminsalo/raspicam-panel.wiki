@@ -13,6 +13,11 @@ Nginxille täytyy asettaa konfiguraatiotiedostossa oikea polku sijaintiin, jossa
 
 ## Paneelin käyttöohje
 
+Oletustunnukset:
+
+- Käyttäjä: admin
+- Salasana: password
+
 Etusivulle saavuttaessa näkyy yhteenveto laitteen tilasta (kaikki ominaisuudet eivät ole vielä implementattuja)
 
 Jos olet unohtanut salasanan, login-sivulla on linkki salasanan resettaukseen (tämä vaatii, että olet asettanut emailin config.txt-tiedostoon)
