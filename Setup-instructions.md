@@ -12,6 +12,9 @@
 
 `./configure --add-module=/home/pi/git/nginx-rtmp-module/ --with-http_ssl_module --prefix=/etc/nginx --sbin-path=/usr/sbin/nginx --conf-path=/etc/nginx/nginx.conf && make && sudo make install`
 
+
+###Nginx with rtmp-module
+
 ####[Nginx https guide](https://www.digitalocean.com/community/tutorials/how-to-create-an-ssl-certificate-on-nginx-for-ubuntu-14-04)
 
 ####[To setup nginx rtmp-streaming module](http://ftp.tuebingen.mpg.de/pub/kyb/towolf/raspberry-camera-streaming/)
