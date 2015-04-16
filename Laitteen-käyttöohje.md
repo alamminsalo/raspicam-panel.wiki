@@ -15,7 +15,7 @@ Nginxille täytyy asettaa konfiguraatiotiedostossa oikea polku sijaintiin, jossa
 
 Etusivulle saavuttaessa näkyy yhteenveto laitteen tilasta (kaikki ominaisuudet eivät ole vielä implementattuja)
 
-Jos olet unohtanut salasanan, login-sivulla on linkki salasanan resettaukseen (tämä vaatii, että olet asettanut emailin config-tiedostoon, install.sh kysyy tämän sinulta suoritettaessa)
+Jos olet unohtanut salasanan, login-sivulla on linkki salasanan resettaukseen (tämä vaatii, että olet asettanut emailin config.txt-tiedostoon)
 
 Livekuvan katselu tapahtuu watch-sivulta. Sivulla on yksinkertainen kytkin streamauksen aloittamiseen ja lopettamiseen. Muista kytkeä stream pois päältä (joko päivittämällä sivu tai painamalla Offline-nappia) lopettaessasi katselun, sillä muutoin se jää päälle.
 
