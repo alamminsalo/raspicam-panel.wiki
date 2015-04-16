@@ -31,7 +31,7 @@ To add nginx and php server user (with me was 'www-data') to video group (to use
 
 `./install.sh`
 
-It will ask for sudo rights, so make sure you do this on administration account
+- It will ask for sudo rights, so make sure you do this on administration account
 
 Needed deps include: php5-fpm mutt raspivid raspistill
 
