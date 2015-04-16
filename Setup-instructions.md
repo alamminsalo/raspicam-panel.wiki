@@ -26,7 +26,9 @@ To add nginx and php server user (with me was 'www-data') to video group (to use
 ###Raspicam
 
 `git clone https://github.com/alamminsalo/raspicam-panel
+
 cd raspicam-panel
+
 ./install.sh`
 
 It will ask for sudo rights, so make sure you do this on administration account
