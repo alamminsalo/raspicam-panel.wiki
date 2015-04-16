@@ -6,7 +6,7 @@
 
 Nginxille täytyy asettaa konfiguraatiotiedostossa oikea polku sijaintiin, jossa php-sivut ovat.
 
-Normaalisti tämä on /var/www/php
+Asennusskripti asettaa tämän defaulttina /var/www-polkuun, sekä myös siirtää php-tiedostot sinne
 
 
  
