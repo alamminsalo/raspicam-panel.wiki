@@ -1,3 +1,5 @@
+Lue ensin [Setup instructions](Setup-instructions)
+
 ##Konfiguraatiotiedostot
 
 - Raspicam: /etc/raspicam/config.txt
