@@ -35,7 +35,7 @@ Before running install.sh, check that correct user (the user with the mutt email
 
 - It will ask for sudo rights, so make sure you do this on administration account
 
-Needed deps include: php5-fpm mutt raspivid raspistill
+**Needed deps include: php5-fpm mutt raspivid raspistill**
 
 Be sure to configure mutt for the user
 
