@@ -9,3 +9,5 @@ Welcome to the raspicam-panel wiki!
 * [Use Cases Diagram](cases)
 * [Sequence Diagram](sequence)
 * [Gantt Chart](gantt)
+* [Setup Instructions](Setup-instructions)
+* [Käyttöohje](kayttoohje)
