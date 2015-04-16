@@ -18,3 +18,5 @@ Jos olet unohtanut salasanan, login-sivulla on linkki salasanan resettaukseen (t
 Livekuvan katselu tapahtuu watch-sivulta. Sivulla on yksinkertainen kytkin streamauksen aloittamiseen ja lopettamiseen. Muista kytkeä stream pois päältä (joko päivittämällä sivu tai painamalla Offline-nappia) lopettaessasi katselun, sillä muutoin se jää päälle.
 
 Asetustenvaihtosivulla voit vaihtaa laitteen asetuksia. Sivu lataa arvot suoraan config.txt-tiedostosta, joten voit samalta sivulta myös käydä katsomassa arvot oikeiksi. Salasanan vaihto edellyttää vähintään kuusimerkkistä jonoa password-kentissä.
+
+Kirjautuminen laitteesta ulos tapahtuu logout-linkillä paneelissa.
