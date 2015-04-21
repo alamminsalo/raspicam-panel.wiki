@@ -7,6 +7,7 @@ Welcome to the raspicam-panel wiki!
 * [Requirements Specification](requirements)
 * [UI-Mockup](mockup)
 * [Use Cases Diagram](cases)
+* [Class Diagram](Class-Diagram)
 * [Sequence Diagram](sequence)
 * [Gantt Chart](gantt)
 * [Setup Instructions](Setup-instructions)
