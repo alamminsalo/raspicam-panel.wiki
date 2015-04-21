@@ -1,5 +1,7 @@
 Welcome to the raspicam-panel wiki!
 
+![](https://blog.adafruit.com/wp-content/uploads/2014/07/1914-01.jpg)
+
 ###Table of Contents
 
 * [About](about)
