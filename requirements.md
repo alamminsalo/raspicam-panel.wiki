@@ -37,14 +37,12 @@ All of this project's software is meant to run locally on the same device.
   * Toggle video/image cameramode
   * Set video mode capture length in seconds
   * Set device sleep time after activating
-  * Enable/disable SSH
-  * Reboot device
 
 * Log Info
  * View the device log on browser
 
 * Live view
- * User can view live image (still images on a timer of 1-5 sec) to test device camera
+ * User can view live video to test device camera
 
 * Logout
   * User can logout from the panel
